@@ -4,10 +4,10 @@ A small command-line Connect Four game written in Ruby and built test-first.
 
 ## Pieces
 
-| Marker | Piece  |
-|--------|--------|
-| 🔴     | Player X |
-| 🟡     | Player O |
+| Marker | Piece      |
+| ------ | ---------- |
+| 🔴     | Player X   |
+| 🟡     | Player O   |
 | ⚫     | empty cell |
 
 ## Requirements
